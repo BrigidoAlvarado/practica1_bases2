@@ -17,7 +17,7 @@ CigAAAH22MuW
 #260818 20:39:58 server id 1  end_log_pos 318 CRC32 0x0d3e494b 	Query	thread_id=9	exec_time=0	error_code=0	xid=0
 SET TIMESTAMP=1787107198/*!*/;
 SET @@session.pseudo_thread_id=9/*!*/;
-SET @@session.foreign_key_checks=1, @@session.sql_auto_is_null=0, @@session.unique_checks=1, @@session.autocommit=1, @@session.check_constraint_checks=1, @@session.system_versioning_insert_history=0/*!*/;
+SET @@session.foreign_key_checks=1, @@session.sql_auto_is_null=0, @@session.unique_checks=1, @@session.autocommit=1/*!*/;
 SET @@session.sql_mode=1168113696/*!*/;
 SET @@session.auto_increment_increment=1, @@session.auto_increment_offset=1/*!*/;
 /*!\C latin1 *//*!*/;

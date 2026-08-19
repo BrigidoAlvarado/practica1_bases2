@@ -17,7 +17,7 @@ CigAAAFlzYg3
 #260818 22:25:44 server id 1  end_log_pos 316 CRC32 0xe2e652a1 	Query	thread_id=13	exec_time=0	error_code=0	xid=0
 SET TIMESTAMP=1787113544/*!*/;
 SET @@session.pseudo_thread_id=13/*!*/;
-SET @@session.foreign_key_checks=1, @@session.sql_auto_is_null=0, @@session.unique_checks=1, @@session.autocommit=1, @@session.check_constraint_checks=1, @@session.system_versioning_insert_history=0/*!*/;
+SET @@session.foreign_key_checks=1, @@session.sql_auto_is_null=0, @@session.unique_checks=1, @@session.autocommit=1/*!*/;
 SET @@session.sql_mode=1168113696/*!*/;
 SET @@session.auto_increment_increment=1, @@session.auto_increment_offset=1/*!*/;
 /*!\C latin1 *//*!*/;
